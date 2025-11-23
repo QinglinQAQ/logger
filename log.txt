@@ -1,0 +1,3 @@
+starting the logger...
+This is a test log with number: 42 and string: Hello World
+Another log entry without extra args
