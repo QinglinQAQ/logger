@@ -1,0 +1,1 @@
+g++ -std=c++14 main.cpp Logger.cpp TaskManager.cpp -o run
